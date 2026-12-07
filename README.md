@@ -7,4 +7,4 @@ Authentic Portuguese, Spanish & Italian Cuisine.
   <img src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=https://JaydaKad.github.io/sabor-menu/" alt="Sabor Menu QR Code">
 </p>
 
-[Click here to view the live menu!](https://JaydaKad.github.io/sabor-menu/)
+[Click here to view the live menu!](elsaborlatino.github.io/restaurant-menu/)
